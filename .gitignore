@@ -1,0 +1,35 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build cache & output
+bin/
+build/
+dist/
+*.log
+
+# Go vendor
+vendor/
+
+# Dependency directories (generally don't commit)
+pkg/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Env
+.env
+db.txt
